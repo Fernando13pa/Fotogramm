@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="DE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <dialog id="dialog" closedby="any">
+
+        <div class="header_dialog">
+            <div id="tittle-img"></div>
+            <button onclick="closeAlbum()">X </button>
+
+        </div>
+
+        <div id="img_insert">
+
+        </div>
+
+        <div class="footer_dialog">
+            <button onclick="bildPrevious()">&#129136;</button>
+            <div>
+                <h3 id="nummer-img"></h3>
+            </div>
+            <button onclick="bildnext()">&#129138;</button>
+        </div>
+
+    </dialog>
+    <header>
+        <img src="Img/favicon.png" alt="">
+        <h1>Fotogram</h1>
+    </header>
+    <main>
+        <h1>Your personal photo album</h1>
+        <section>
+            <!-- <a href=""> -->
+            <img id="0" src="Img/fondos-de-paisajes-naturales-.jpg" alt="Bild 1"
+                onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="1" src="Img/galapagos-islands-ecuador-1.webp" alt="Bild 2"
+                onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="2" src="Img/himmel.jpg" alt="Bild 3" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="3" src="Img/Löwe.jpg" alt="Bild 4" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="4" src="Img/nein.jpg" alt="Bild 5" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="5" src="Img/paseo.jpg" alt="Bild 6" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="6" src="Img/pexels-.jpg" alt="Bild 7" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="7" src="Img/rothenburg-.jpg" alt="Bild 8" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="8" src="Img/shutterstock.jpg" alt="Bild 9" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="9" src="Img/Tren-Libertad.jpg" alt="Bild 10" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="10" src="Img/volcan.jpg" alt="Bild 11" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+            <!-- <a href=""> -->
+            <img id="11" src="Img/was guckst.jpeg" alt="Bild 12" onclick="dialogAlbum(); albumOpen(this.id);">
+            <!-- </a> -->
+        </section>
+    </main>
+
+
+    <footer>
+        <img src="Img/logo Developer.png" alt="">
+    </footer>
+
+    <script src="script.js"> </script>
+</body>
+
+</html>
